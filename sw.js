@@ -1,6 +1,6 @@
 // Noble Cakes & Kitchen service worker: lets the site open offline and load fast.
 // Change VERSION whenever you upload a new index.html so phones pick up the update.
-const VERSION = 'noble-v7';
+const VERSION = 'noble-v8';
 const SHELL = ['./', 'index.html', 'style.css', 'app.js', 'pwa.js', 'gallery.json', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png'];
 
 self.addEventListener('install', (e) => {
