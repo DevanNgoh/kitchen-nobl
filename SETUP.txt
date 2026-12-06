@@ -1,0 +1,38 @@
+ONE-TIME SETUP: so the "Update website" button works
+(about 15 minutes, free. Do this once; after that updating is one button.)
+
+1. Make a free account at github.com.
+
+2. Create a repository: click "New repository". Name it, for example, noble-cakes.
+   Choose "Public". Click "Create repository".
+
+3. Upload the website: on the new repository page click "uploading an existing file".
+   Open the unzipped website folder, select EVERYTHING inside it (all files AND the
+   photos and icons folders) and drag it into the page. Click "Commit changes".
+
+4. Turn the site on: in the repository click Settings > Pages. Under "Build and
+   deployment" choose "Deploy from a branch", pick branch "main" and folder "/ (root)",
+   then Save. After 1 to 2 minutes your website address appears at the top:
+   https://YOURUSERNAME.github.io/noble-cakes/
+
+5. Make an access token (this is what lets the admin page publish for you):
+   GitHub > your picture (top right) > Settings > Developer settings >
+   Personal access tokens > Fine-grained tokens > Generate new token.
+   - Repository access: "Only select repositories" > choose noble-cakes
+   - Permissions > Repository permissions > Contents: "Read and write"
+   - Generate and COPY the token (starts with github_pat_). Keep it private.
+   Tokens expire. Pick the longest time allowed, and make a new one when it does.
+
+6. Open YOURWEBSITE/admin.html, enter the password, open "Connect to your website",
+   fill in: your GitHub username, repository name (noble-cakes), branch (main), and
+   the token. Press Save, then Test connection.
+
+EVERY DAY AFTER THAT
+Open the admin page > Add photos > name them > press "Update website".
+Wait 1 to 2 minutes and refresh the website. Done.
+
+NOTES
+- The token is saved only on the phone or computer where you typed it.
+- Photos you remove from the list disappear from the site; the old picture files
+  stay stored in the repository, which is harmless.
+- If the update button says GitHub rejected the token, make a new token (step 5).
