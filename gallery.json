@@ -7,7 +7,7 @@
       "thumb": "photos/thumbs/nmxcg29k50.jpg",
       "caption": "Bright Orange Flowery Cake",
       "cat": "b",
-      "home": true
+      "home": false
     },
     {
       "id": "nmxcg1iag0",
@@ -31,7 +31,7 @@
       "thumb": "photos/thumbs/nmxcfzscc0.jpg",
       "caption": "Green Flower Cake",
       "cat": "b",
-      "home": true
+      "home": false
     },
     {
       "id": "nmxcfz2zp0",
@@ -55,7 +55,7 @@
       "thumb": "photos/thumbs/nmxcfvvz60.jpg",
       "caption": "Pink n White",
       "cat": "b",
-      "home": true
+      "home": false
     },
     {
       "id": "nmxcfuurx0",
