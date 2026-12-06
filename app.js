@@ -1,7 +1,7 @@
 (function () {
   'use strict';
   // ===== EDIT THIS LINE: where cake requests are sent =====
-  var CONFIG = { email: 'hello@example.com', phone: '9719006064', business: 'Noble Cakes' };
+  var CONFIG = { email: 'noblekitchencakes@gmail.com', phone: '9719006064', business: 'Noble Cakes' };
 
   var root = document.documentElement;
   function $(s, r) { return (r || document).querySelector(s); }
