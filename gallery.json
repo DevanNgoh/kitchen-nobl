@@ -2,6 +2,14 @@
   "version": 1,
   "photos": [
     {
+      "id": "nmxc7tq3e0",
+      "file": "photos/nmxc7tq3e0.jpg",
+      "thumb": "photos/thumbs/nmxc7tq3e0.jpg",
+      "caption": "Spider Cake",
+      "cat": "b",
+      "home": false
+    },
+    {
       "id": "p01",
       "file": "photos/cake01.jpg",
       "thumb": "photos/thumbs/cake01.jpg",
