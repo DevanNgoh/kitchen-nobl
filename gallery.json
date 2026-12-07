@@ -2,6 +2,30 @@
   "version": 1,
   "photos": [
     {
+      "id": "nmxdg6gnl2",
+      "file": "photos/nmxdg6gnl2.jpg",
+      "thumb": "photos/thumbs/nmxdg6gnl2.jpg",
+      "caption": "Pink Sad Face Cake",
+      "cat": "b",
+      "home": false
+    },
+    {
+      "id": "nmxdg6gmj1",
+      "file": "photos/nmxdg6gmj1.jpg",
+      "thumb": "photos/thumbs/nmxdg6gmj1.jpg",
+      "caption": "Green Goodbye Cakes",
+      "cat": "b",
+      "home": false
+    },
+    {
+      "id": "nmxdg6gku0",
+      "file": "photos/nmxdg6gku0.jpg",
+      "thumb": "photos/thumbs/nmxdg6gku0.jpg",
+      "caption": "Simple Plain White Cakes",
+      "cat": "b",
+      "home": false
+    },
+    {
       "id": "nmxcgt78z0",
       "file": "photos/nmxcgt78z0.jpg",
       "thumb": "photos/thumbs/nmxcgt78z0.jpg",
