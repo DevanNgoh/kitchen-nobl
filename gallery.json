@@ -2,11 +2,59 @@
   "version": 1,
   "photos": [
     {
+      "id": "nmxdhoyyr0",
+      "file": "photos/nmxdhoyyr0.jpg",
+      "thumb": "photos/thumbs/nmxdhoyyr0.jpg",
+      "caption": "Blue Birthday Cake",
+      "cat": "b",
+      "home": false
+    },
+    {
+      "id": "nmxdho3dx0",
+      "file": "photos/nmxdho3dx0.jpg",
+      "thumb": "photos/thumbs/nmxdho3dx0.jpg",
+      "caption": "Daisy Flowery Brown Cake",
+      "cat": "b",
+      "home": true
+    },
+    {
+      "id": "nmxdhjxkf3",
+      "file": "photos/nmxdhjxkf3.jpg",
+      "thumb": "photos/thumbs/nmxdhjxkf3.jpg",
+      "caption": "Colorful cake",
+      "cat": "c",
+      "home": false
+    },
+    {
+      "id": "nmxdhjxk62",
+      "file": "photos/nmxdhjxk62.jpg",
+      "thumb": "photos/thumbs/nmxdhjxk62.jpg",
+      "caption": "Pink Flowery Cake",
+      "cat": "w",
+      "home": false
+    },
+    {
+      "id": "nmxdhjxjw1",
+      "file": "photos/nmxdhjxjw1.jpg",
+      "thumb": "photos/thumbs/nmxdhjxjw1.jpg",
+      "caption": "Green & White Flower Cake",
+      "cat": "c",
+      "home": false
+    },
+    {
+      "id": "nmxdhjxjn0",
+      "file": "photos/nmxdhjxjn0.jpg",
+      "thumb": "photos/thumbs/nmxdhjxjn0.jpg",
+      "caption": "White with Purple Ribbon Cake",
+      "cat": "w",
+      "home": false
+    },
+    {
       "id": "nmxdg6gnl2",
       "file": "photos/nmxdg6gnl2.jpg",
       "thumb": "photos/thumbs/nmxdg6gnl2.jpg",
       "caption": "Pink Sad Face Cake",
-      "cat": "b",
+      "cat": "c",
       "home": false
     },
     {
@@ -14,7 +62,7 @@
       "file": "photos/nmxdg6gmj1.jpg",
       "thumb": "photos/thumbs/nmxdg6gmj1.jpg",
       "caption": "Green Goodbye Cakes",
-      "cat": "b",
+      "cat": "c",
       "home": false
     },
     {
@@ -22,22 +70,6 @@
       "file": "photos/nmxdg6gku0.jpg",
       "thumb": "photos/thumbs/nmxdg6gku0.jpg",
       "caption": "Simple Plain White Cakes",
-      "cat": "b",
-      "home": false
-    },
-    {
-      "id": "nmxcgt78z0",
-      "file": "photos/nmxcgt78z0.jpg",
-      "thumb": "photos/thumbs/nmxcgt78z0.jpg",
-      "caption": "Daisy Chocolate Cake",
-      "cat": "b",
-      "home": true
-    },
-    {
-      "id": "nmxcgsa860",
-      "file": "photos/nmxcgsa860.jpg",
-      "thumb": "photos/thumbs/nmxcgsa860.jpg",
-      "caption": "Blue Birthday Cake",
       "cat": "b",
       "home": false
     },
